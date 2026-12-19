@@ -81,7 +81,19 @@ const Utils = require("./utils.js")
 // ========================================================================
 
 const Meat = require("./meat.js");
-Meat.beat();
+Meat.beat();!DOCTYPE html>
+<html>
+<head>
+  <title>BonziWORLD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>BonziWORLD</h1>
+
+  <script src="script.js"></script>
+</body>
+</html>
 
 // Console commands
 const Console = require('./console.js');
